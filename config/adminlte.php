@@ -297,8 +297,8 @@ return [
     | https://github.com/jeroennoten/Laravel-AdminLTE/wiki/Menu-Configuration
     |
     */
-
-    'menu' => [
+    'menu' => [],
+    /*'menu' => [
         // Navbar items:
         [
             'type' => 'fullscreen-widget',
@@ -387,7 +387,7 @@ return [
         ],
 
 
-    ],
+    ],*/
 
     /*
     |--------------------------------------------------------------------------
